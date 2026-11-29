@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-08-16T08:57:01.882Z",
+  "generatedAt": "2026-11-29T00:00:00.000Z",
   "songs": [
     {
       "id": 1,
@@ -26889,6 +26889,30 @@
       "isFree": false,
       "importBatch": "advanced-final-screenshots-20261116",
       "importSourceImage": "image(20261115-214933).png"
+    },
+    {
+      "id": 1125,
+      "slug": "song-1125-chai-vdvoem-den-rozhdeniya",
+      "artist": "Чай вдвоём",
+      "title": "День рождения",
+      "level": "Начинающий",
+      "sections": [
+        "Начинающий"
+      ],
+      "description": "",
+      "features": [],
+      "keyName": "Не указана",
+      "barre": null,
+      "difficulty": 1,
+      "coverStyle": "violet",
+      "isNew": true,
+      "isPopular": false,
+      "popularity": 0,
+      "createdAt": "2026-11-29T00:00:00.000Z",
+      "pdfPrice": 49,
+      "videoPrice": 149,
+      "videoAvailable": false,
+      "isFree": false
     }
   ]
 }
