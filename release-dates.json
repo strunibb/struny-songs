@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-25T23:19:57.437Z",
+  "updatedAt": "2026-11-29T16:30:36.568Z",
   "dates": {
     "1": {
       "date": "2010",
@@ -6153,6 +6153,14 @@
       "artist": "Фабрика",
       "title": "Про любовь",
       "confidence": "musicbrainz-exact"
+    },
+    "1125": {
+      "date": "2004",
+      "precision": "year",
+      "source": "https://musicbrainz.org/recording/b85ff7e2-a2be-47da-83fa-b6e9ba829217",
+      "artist": "Чай вдвоём",
+      "title": "День рождения",
+      "confidence": "musicbrainz-exact"
     }
   },
   "attempts": {
@@ -11775,10 +11783,15 @@
       "signature": "фабрика|про любовь",
       "checkedAt": "2026-11-16T16:41:32.955Z",
       "found": true
+    },
+    "1125": {
+      "signature": "чаи вдвоем|день рождения",
+      "checkedAt": "2026-11-29T16:30:36.132Z",
+      "found": true
     }
   },
   "summary": {
-    "catalogSize": 1124,
-    "verifiedDates": 769
+    "catalogSize": 1125,
+    "verifiedDates": 770
   }
 }
