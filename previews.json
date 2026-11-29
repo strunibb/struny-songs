@@ -1,7 +1,34 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T01:41:37.628Z",
+  "updatedAt": "2026-11-29T09:28:08.176Z",
   "tracks": {
+    "229": {
+      "artist": "Егор Крид",
+      "title": "Будильник",
+      "videoId": "UwxTUXB8peI",
+      "start": 0,
+      "source": "musicbrainz-recording-free-stream",
+      "recording": "https://musicbrainz.org/recording/8089c833-e0bd-49f8-8eca-477b6106b821",
+      "verifiedAt": "2026-11-29T09:26:57.358Z"
+    },
+    "235": {
+      "artist": "Егор Крид",
+      "title": "Невеста",
+      "videoId": "Jg3gwyoUrhE",
+      "start": 0,
+      "source": "musicbrainz-recording-free-stream",
+      "recording": "https://musicbrainz.org/recording/1ceec66e-163c-4425-af78-d5474f6ed428",
+      "verifiedAt": "2026-11-29T09:26:05.102Z"
+    },
+    "237": {
+      "artist": "Егор Крид",
+      "title": "Самая-самая",
+      "videoId": "bFHak21e230",
+      "start": 0,
+      "source": "musicbrainz-recording-free-stream",
+      "recording": "https://musicbrainz.org/recording/c51e52f3-c842-4fe0-81ac-67e80309512e",
+      "verifiedAt": "2026-11-29T09:25:39.006Z"
+    },
     "388": {
       "artist": "ЛСП",
       "title": "Монетка",
@@ -436,6 +463,131 @@
     "200": {
       "signature": "ддт|просвистела",
       "checkedAt": "2026-11-28T20:34:11.401Z",
+      "found": false
+    },
+    "222": {
+      "signature": "дора|дорадура",
+      "checkedAt": "2026-11-29T09:28:07.757Z",
+      "found": false
+    },
+    "223": {
+      "signature": "дора|ек",
+      "checkedAt": "2026-11-29T09:28:02.949Z",
+      "found": false
+    },
+    "224": {
+      "signature": "дора|лоллилав",
+      "checkedAt": "2026-11-29T09:27:43.204Z",
+      "found": false
+    },
+    "225": {
+      "signature": "дора|осень пьяная",
+      "checkedAt": "2026-11-29T09:27:43.025Z",
+      "found": false
+    },
+    "226": {
+      "signature": "дора|поздно feat feduk",
+      "checkedAt": "2026-11-29T09:27:23.301Z",
+      "found": false
+    },
+    "227": {
+      "signature": "дора|la boheme",
+      "checkedAt": "2026-11-29T09:27:22.053Z",
+      "found": false
+    },
+    "228": {
+      "signature": "евгении белоусов|девчонка девчонка",
+      "checkedAt": "2026-11-29T09:27:16.965Z",
+      "found": false
+    },
+    "229": {
+      "signature": "егор крид|будильник",
+      "checkedAt": "2026-11-29T09:26:57.358Z",
+      "found": true
+    },
+    "230": {
+      "signature": "егор крид|девочка с картинки",
+      "checkedAt": "2026-11-29T09:26:51.390Z",
+      "found": false
+    },
+    "231": {
+      "signature": "егор крид|дым feat jony",
+      "checkedAt": "2026-11-29T09:26:44.936Z",
+      "found": false
+    },
+    "232": {
+      "signature": "егор крид|если ты меня не любишь feat molly",
+      "checkedAt": "2026-11-29T09:26:44.762Z",
+      "found": false
+    },
+    "233": {
+      "signature": "егор крид|завтра feat баста",
+      "checkedAt": "2026-11-29T09:26:25.016Z",
+      "found": false
+    },
+    "234": {
+      "signature": "егор крид|надо ли",
+      "checkedAt": "2026-11-29T09:26:24.842Z",
+      "found": false
+    },
+    "235": {
+      "signature": "егор крид|невеста",
+      "checkedAt": "2026-11-29T09:26:05.102Z",
+      "found": true
+    },
+    "236": {
+      "signature": "егор крид|папина дочка",
+      "checkedAt": "2026-11-29T09:25:58.781Z",
+      "found": false
+    },
+    "237": {
+      "signature": "егор крид|самая самая",
+      "checkedAt": "2026-11-29T09:25:39.006Z",
+      "found": true
+    },
+    "238": {
+      "signature": "елена ваенга|таига",
+      "checkedAt": "2026-11-29T09:25:31.370Z",
+      "found": false
+    },
+    "239": {
+      "signature": "жанна фриске|а на море белыи песок",
+      "checkedAt": "2026-11-29T09:25:26.564Z",
+      "found": false
+    },
+    "240": {
+      "signature": "жанна фриске|где то летом",
+      "checkedAt": "2026-11-29T09:25:06.801Z",
+      "found": false
+    },
+    "241": {
+      "signature": "жанна фриске|ла ла ла",
+      "checkedAt": "2026-11-29T09:24:53.251Z",
+      "found": false
+    },
+    "242": {
+      "signature": "жанна фриске|портофино",
+      "checkedAt": "2026-11-29T09:24:45.383Z",
+      "found": false
+    },
+    "243": {
+      "signature": "женя трофимов|корабли",
+      "checkedAt": "2026-11-29T09:24:37.929Z",
+      "found": false
+    },
+    "244": {
+      "signature": "женя трофимов|море",
+      "checkedAt": "2026-11-29T09:24:33.291Z",
+      "found": false
+    },
+    "245": {
+      "signature": "женя трофимов|номер",
+      "checkedAt": "2026-11-29T09:24:31.597Z",
+      "found": false
+    },
+    "246": {
+      "signature": "женя трофимов|ночь",
+      "checkedAt": "2026-11-29T09:24:24.711Z",
       "found": false
     },
     "247": {
@@ -4786,6 +4938,6 @@
   },
   "summary": {
     "catalogSize": 1124,
-    "verifiedVideos": 32
+    "verifiedVideos": 35
   }
 }
