@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T09:28:08.176Z",
+  "updatedAt": "2026-11-29T18:20:14.946Z",
   "tracks": {
     "229": {
       "artist": "Егор Крид",
@@ -455,14 +455,134 @@
       "checkedAt": "2026-11-26T19:20:54.450Z",
       "found": false
     },
+    "196": {
+      "signature": "даите танк|спам",
+      "checkedAt": "2026-11-29T18:20:14.506Z",
+      "found": false
+    },
+    "197": {
+      "signature": "даите танк|сюрприз",
+      "checkedAt": "2026-11-29T18:20:08.530Z",
+      "found": false
+    },
     "198": {
       "signature": "даите танк|утро",
       "checkedAt": "2026-11-26T19:20:34.644Z",
       "found": false
     },
+    "199": {
+      "signature": "ддт|осенняя",
+      "checkedAt": "2026-11-29T18:20:03.236Z",
+      "found": false
+    },
     "200": {
       "signature": "ддт|просвистела",
       "checkedAt": "2026-11-28T20:34:11.401Z",
+      "found": false
+    },
+    "201": {
+      "signature": "денис маиданов|вечная любовь",
+      "checkedAt": "2026-11-29T18:19:43.620Z",
+      "found": false
+    },
+    "202": {
+      "signature": "джарахов|наладится",
+      "checkedAt": "2026-11-29T18:19:37.170Z",
+      "found": false
+    },
+    "203": {
+      "signature": "джиган юлия савичева|отпусти",
+      "checkedAt": "2026-11-29T18:19:17.460Z",
+      "found": false
+    },
+    "204": {
+      "signature": "джизус|век эвтаназии",
+      "checkedAt": "2026-11-29T18:19:16.175Z",
+      "found": false
+    },
+    "205": {
+      "signature": "джизус|ветер моих перемен",
+      "checkedAt": "2026-11-29T18:19:07.907Z",
+      "found": false
+    },
+    "206": {
+      "signature": "джизус|во имя любви",
+      "checkedAt": "2026-11-29T18:18:48.160Z",
+      "found": false
+    },
+    "207": {
+      "signature": "джизус|девочка мечта",
+      "checkedAt": "2026-11-29T18:18:42.012Z",
+      "found": false
+    },
+    "208": {
+      "signature": "джизус|луна",
+      "checkedAt": "2026-11-29T18:18:35.867Z",
+      "found": false
+    },
+    "209": {
+      "signature": "джизус|наши сердца",
+      "checkedAt": "2026-11-29T18:18:27.917Z",
+      "found": false
+    },
+    "210": {
+      "signature": "джизус|открои глаза",
+      "checkedAt": "2026-11-29T18:18:08.163Z",
+      "found": false
+    },
+    "211": {
+      "signature": "джизус|ты ничего не поняла",
+      "checkedAt": "2026-11-29T18:18:04.850Z",
+      "found": false
+    },
+    "212": {
+      "signature": "джизус|человек которыи изменил все",
+      "checkedAt": "2026-11-29T18:17:45.217Z",
+      "found": false
+    },
+    "213": {
+      "signature": "джизус|что мы с тобои наделали",
+      "checkedAt": "2026-11-29T18:17:42.565Z",
+      "found": false
+    },
+    "214": {
+      "signature": "джизус|элисс",
+      "checkedAt": "2026-11-29T18:17:35.952Z",
+      "found": false
+    },
+    "215": {
+      "signature": "джизус|я познал себя",
+      "checkedAt": "2026-11-29T18:17:29.810Z",
+      "found": false
+    },
+    "216": {
+      "signature": "джизус|я умираю для тебя",
+      "checkedAt": "2026-11-29T18:17:23.682Z",
+      "found": false
+    },
+    "217": {
+      "signature": "диана гурцкая|ты здесь",
+      "checkedAt": "2026-11-29T18:17:18.859Z",
+      "found": false
+    },
+    "218": {
+      "signature": "диана гурцкая|ты знаешь мама",
+      "checkedAt": "2026-11-29T18:16:59.097Z",
+      "found": false
+    },
+    "219": {
+      "signature": "дискотека авария|малинки",
+      "checkedAt": "2026-11-29T18:16:52.789Z",
+      "found": false
+    },
+    "220": {
+      "signature": "дискотека авария|новогодняя",
+      "checkedAt": "2026-11-29T18:16:33.024Z",
+      "found": false
+    },
+    "221": {
+      "signature": "дора|вторилась",
+      "checkedAt": "2026-11-29T18:16:19.246Z",
       "found": false
     },
     "222": {
@@ -4934,10 +5054,15 @@
       "signature": "фабрика|про любовь",
       "checkedAt": "2026-11-17T08:59:37.282Z",
       "found": false
+    },
+    "1125": {
+      "signature": "чаи вдвоем|день рождения",
+      "checkedAt": "2026-11-29T18:16:17.918Z",
+      "found": false
     }
   },
   "summary": {
-    "catalogSize": 1124,
+    "catalogSize": 1125,
     "verifiedVideos": 35
   }
 }
