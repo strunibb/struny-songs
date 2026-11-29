@@ -5589,12 +5589,19 @@
       "signature": "v2-apple-ru-us|фабрика про любовь",
       "at": "2026-11-15T23:49:28.594Z",
       "found": true
+    },
+    "1125": {
+      "signature": "v2-apple-ru-us|чаи вдвоем день рождения",
+      "at": "2026-11-29T12:13:14.910Z",
+      "found": true
     }
   },
-  "updatedAt": "2026-11-29T05:39:16.267Z",
+  "updatedAt": "2026-11-29T12:13:14.943Z",
   "summary": {
-    "total": 1124,
-    "covers": 867,
-    "withoutVerifiedCover": 257
+    "total": 1125,
+    "covers": 868,
+    "withoutVerifiedCover": 257,
+    "scannedThisRun": 1,
+    "foundThisRun": 1
   }
 }
