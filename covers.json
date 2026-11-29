@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T12:13:14.943Z",
+  "updatedAt": "2026-11-29T14:33:59.379Z",
   "covers": {
     "1": {
       "url": "https://coverartarchive.org/release/e2ddc9e6-4540-4ace-8e16-c8129b749202/38255140400-500.jpg",
@@ -6921,7 +6921,8 @@
       "source": "https://musicbrainz.org/release-group/3b5c0835-0de4-46be-9b7f-9171610e40ae",
       "artist": "Чай вдвоём",
       "title": "День рождения",
-      "origin": "musicbrainz-exact"
+      "origin": "musicbrainz-exact",
+      "album": "Музыка. Ру 2"
     }
   }
 }
