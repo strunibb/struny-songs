@@ -310,7 +310,7 @@
       "slug": "library-agata-kristi-kak-na-voyne",
       "artist": "Агата Кристи",
       "title": "Как на войне",
-      "level": "Фингерстайл",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [
         "Фингерстайл",
@@ -318,7 +318,7 @@
       ],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 4,
+      "difficulty": 1,
       "coverStyle": "silver",
       "isNew": false,
       "isPopular": true,
@@ -327,7 +327,7 @@
       "pdfPrice": 129,
       "videoPrice": 258,
       "sections": [
-        "Фингерстайл"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -2026,12 +2026,12 @@
       "slug": "library-basta-sansara",
       "artist": "Баста",
       "title": "Сансара",
-      "level": "Продвинутый",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 3,
+      "difficulty": 1,
       "coverStyle": "silver",
       "isNew": false,
       "isPopular": true,
@@ -2040,7 +2040,7 @@
       "pdfPrice": 50,
       "videoPrice": 50,
       "sections": [
-        "Продвинутый"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -2589,12 +2589,12 @@
       "slug": "library-bravo-veter-znaet",
       "artist": "Браво",
       "title": "Ветер знает",
-      "level": "Продвинутый",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 3,
+      "difficulty": 1,
       "coverStyle": "violet",
       "isNew": false,
       "isPopular": true,
@@ -2603,7 +2603,7 @@
       "pdfPrice": 50,
       "videoPrice": 50,
       "sections": [
-        "Продвинутый"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -2635,12 +2635,12 @@
       "slug": "library-bravo-lyubite-devushki",
       "artist": "Браво",
       "title": "Любите, девушки",
-      "level": "Продвинутый",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 3,
+      "difficulty": 1,
       "coverStyle": "forest",
       "isNew": false,
       "isPopular": true,
@@ -2649,7 +2649,7 @@
       "pdfPrice": 50,
       "videoPrice": 50,
       "sections": [
-        "Продвинутый"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -2704,21 +2704,21 @@
       "slug": "library-bratya-grim-kusturitsa",
       "artist": "Братья Грим",
       "title": "Кустурица",
-      "level": "Продвинутый",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 3,
+      "difficulty": 1,
       "coverStyle": "silver",
       "isNew": false,
-      "isPopular": false,
+      "isPopular": true,
       "popularity": 0,
       "createdAt": "2026-08-16T00:00:00.000Z",
       "pdfPrice": 50,
       "videoPrice": 50,
       "sections": [
-        "Продвинутый"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -3400,12 +3400,12 @@
       "slug": "library-valentin-strykalo-ulitsa-stalevarov",
       "artist": "Валентин Стрыкало",
       "title": "Улица Сталеваров",
-      "level": "Продвинутый",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 3,
+      "difficulty": 1,
       "coverStyle": "ocean",
       "isNew": false,
       "isPopular": true,
@@ -3414,7 +3414,7 @@
       "pdfPrice": 50,
       "videoPrice": 50,
       "sections": [
-        "Продвинутый"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -3469,12 +3469,12 @@
       "slug": "library-vanya-dmitrienko-36-6",
       "artist": "Ваня Дмитриенко",
       "title": "36.6",
-      "level": "Продвинутый",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 3,
+      "difficulty": 1,
       "coverStyle": "ember",
       "isNew": false,
       "isPopular": true,
@@ -3483,7 +3483,7 @@
       "pdfPrice": 50,
       "videoPrice": 50,
       "sections": [
-        "Продвинутый"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -3699,12 +3699,12 @@
       "slug": "library-vanya-dmitrienko-sterva",
       "artist": "Ваня Дмитриенко",
       "title": "Стерва",
-      "level": "Продвинутый",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 3,
+      "difficulty": 1,
       "coverStyle": "ocean",
       "isNew": false,
       "isPopular": true,
@@ -3713,7 +3713,7 @@
       "pdfPrice": 50,
       "videoPrice": 50,
       "sections": [
-        "Продвинутый"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -5863,12 +5863,12 @@
       "slug": "library-zhuki-batareyka",
       "artist": "Жуки",
       "title": "Батарейка",
-      "level": "Продвинутый",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 3,
+      "difficulty": 1,
       "coverStyle": "sunset",
       "isNew": false,
       "isPopular": true,
@@ -5877,7 +5877,7 @@
       "pdfPrice": 50,
       "videoPrice": 50,
       "sections": [
-        "Продвинутый"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -6055,7 +6055,7 @@
       "difficulty": 1,
       "coverStyle": "forest",
       "isNew": false,
-      "isPopular": false,
+      "isPopular": true,
       "popularity": 0,
       "createdAt": "2026-08-16T00:00:00.000Z",
       "pdfPrice": 25,
@@ -6162,7 +6162,7 @@
       "slug": "library-zveri-rayony-kvartaly",
       "artist": "Звери",
       "title": "Районы-кварталы",
-      "level": "Фингерстайл",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [
         "Фингерстайл",
@@ -6170,7 +6170,7 @@
       ],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 4,
+      "difficulty": 1,
       "coverStyle": "violet",
       "isNew": false,
       "isPopular": true,
@@ -6179,7 +6179,7 @@
       "pdfPrice": 129,
       "videoPrice": 258,
       "sections": [
-        "Фингерстайл"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -7133,12 +7133,12 @@
       "slug": "library-kino-gruppa-krovi",
       "artist": "Кино",
       "title": "Группа крови",
-      "level": "Продвинутый",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 3,
+      "difficulty": 1,
       "coverStyle": "forest",
       "isNew": false,
       "isPopular": true,
@@ -7147,7 +7147,7 @@
       "pdfPrice": 50,
       "videoPrice": 50,
       "sections": [
-        "Продвинутый"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -7331,7 +7331,7 @@
       "slug": "library-kino-kukushka",
       "artist": "Кино",
       "title": "Кукушка",
-      "level": "Фингерстайл",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [
         "Фингерстайл",
@@ -7339,7 +7339,7 @@
       ],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 4,
+      "difficulty": 1,
       "coverStyle": "forest",
       "isNew": false,
       "isPopular": true,
@@ -7348,7 +7348,7 @@
       "pdfPrice": 129,
       "videoPrice": 258,
       "sections": [
-        "Фингерстайл"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -8042,7 +8042,7 @@
       "slug": "library-korol-i-shut-kukla-kolduna",
       "artist": "Король и Шут",
       "title": "Кукла колдуна",
-      "level": "Фингерстайл",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [
         "Фингерстайл",
@@ -8051,7 +8051,7 @@
       ],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 4,
+      "difficulty": 1,
       "coverStyle": "sunset",
       "isNew": false,
       "isPopular": true,
@@ -8060,7 +8060,7 @@
       "pdfPrice": 129,
       "videoPrice": 258,
       "sections": [
-        "Фингерстайл",
+        "Начинающий",
         "Зарубежный рок"
       ],
       "isFree": false
@@ -8070,7 +8070,7 @@
       "slug": "korol-i-shut-lesnik",
       "artist": "Король и Шут",
       "title": "Лесник",
-      "level": "Фингерстайл",
+      "level": "Начинающий",
       "description": "Разбираем узнаваемый ритм, аккорды, динамику куплетов и уверенную игру под оригинал.",
       "features": [
         "Аккорды",
@@ -8081,7 +8081,7 @@
       ],
       "keyName": "Оригинал",
       "barre": true,
-      "difficulty": 4,
+      "difficulty": 1,
       "coverStyle": "ember",
       "isNew": true,
       "isPopular": true,
@@ -8101,7 +8101,7 @@
       "pdfPrice": 129,
       "videoPrice": 258,
       "sections": [
-        "Фингерстайл"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -8294,12 +8294,12 @@
       "slug": "library-korol-i-shut-severnyy-flot",
       "artist": "Король и Шут",
       "title": "Северный Флот",
-      "level": "Продвинутый",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 3,
+      "difficulty": 1,
       "coverStyle": "violet",
       "isNew": false,
       "isPopular": true,
@@ -8308,7 +8308,7 @@
       "pdfPrice": 50,
       "videoPrice": 50,
       "sections": [
-        "Продвинутый"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -10076,12 +10076,12 @@
       "slug": "library-martin-ty-sluchilas",
       "artist": "Мартин",
       "title": "Ты случилась",
-      "level": "Продвинутый",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 3,
+      "difficulty": 1,
       "coverStyle": "ocean",
       "isNew": false,
       "isPopular": true,
@@ -10090,7 +10090,7 @@
       "pdfPrice": 50,
       "videoPrice": 50,
       "sections": [
-        "Продвинутый"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -11228,12 +11228,12 @@
       "slug": "library-nervy-da-ili-net-ty-idealna",
       "artist": "Нервы",
       "title": "Да или нет (Ты идеальна)",
-      "level": "Продвинутый",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 3,
+      "difficulty": 1,
       "coverStyle": "sunset",
       "isNew": false,
       "isPopular": true,
@@ -11242,7 +11242,7 @@
       "pdfPrice": 50,
       "videoPrice": 50,
       "sections": [
-        "Продвинутый"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -11389,12 +11389,12 @@
       "slug": "library-nervy-muza",
       "artist": "Нервы",
       "title": "Муза",
-      "level": "Продвинутый",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 3,
+      "difficulty": 1,
       "coverStyle": "ocean",
       "isNew": false,
       "isPopular": true,
@@ -11403,7 +11403,7 @@
       "pdfPrice": 50,
       "videoPrice": 50,
       "sections": [
-        "Продвинутый"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -11599,12 +11599,12 @@
       "slug": "library-nervy-schaste",
       "artist": "Нервы",
       "title": "Счастье",
-      "level": "Продвинутый",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 3,
+      "difficulty": 1,
       "coverStyle": "sunset",
       "isNew": false,
       "isPopular": true,
@@ -11613,7 +11613,7 @@
       "pdfPrice": 50,
       "videoPrice": 50,
       "sections": [
-        "Продвинутый"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -11645,12 +11645,12 @@
       "slug": "library-nervy-ya-ne-hochu-bez-tebya-spat",
       "artist": "Нервы",
       "title": "Я не хочу без тебя спать",
-      "level": "Продвинутый",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 3,
+      "difficulty": 1,
       "coverStyle": "ocean",
       "isNew": false,
       "isPopular": true,
@@ -11659,7 +11659,7 @@
       "pdfPrice": 50,
       "videoPrice": 50,
       "sections": [
-        "Продвинутый"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -12245,12 +12245,12 @@
       "slug": "library-pornofilmy-prosti-proschay-privet",
       "artist": "Порнофильмы",
       "title": "Прости, прощай, привет",
-      "level": "Продвинутый",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 3,
+      "difficulty": 1,
       "coverStyle": "sunset",
       "isNew": false,
       "isPopular": true,
@@ -12259,7 +12259,7 @@
       "pdfPrice": 50,
       "videoPrice": 50,
       "sections": [
-        "Продвинутый"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -12638,12 +12638,12 @@
       "slug": "library-ruki-vverh-kroshka-moya",
       "artist": "Руки Вверх!",
       "title": "Крошка моя",
-      "level": "Продвинутый",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 3,
+      "difficulty": 1,
       "coverStyle": "ocean",
       "isNew": false,
       "isPopular": true,
@@ -12652,7 +12652,7 @@
       "pdfPrice": 50,
       "videoPrice": 50,
       "sections": [
-        "Продвинутый"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -13397,12 +13397,12 @@
       "slug": "library-sergey-trofimov-gorod-sochi",
       "artist": "Сергей Трофимов",
       "title": "Город Сочи",
-      "level": "Продвинутый",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 3,
+      "difficulty": 1,
       "coverStyle": "ember",
       "isNew": false,
       "isPopular": true,
@@ -13411,7 +13411,7 @@
       "pdfPrice": 50,
       "videoPrice": 50,
       "sections": [
-        "Продвинутый"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -14098,12 +14098,12 @@
       "slug": "library-tantsy-minus-gorod-skazka",
       "artist": "Танцы Минус",
       "title": "Город-сказка",
-      "level": "Продвинутый",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 3,
+      "difficulty": 1,
       "coverStyle": "ocean",
       "isNew": false,
       "isPopular": true,
@@ -14112,7 +14112,7 @@
       "pdfPrice": 50,
       "videoPrice": 50,
       "sections": [
-        "Продвинутый"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -14403,12 +14403,12 @@
       "slug": "library-tima-belorusskih-nezabudka",
       "artist": "Тима Белорусских",
       "title": "Незабудка",
-      "level": "Продвинутый",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 3,
+      "difficulty": 1,
       "coverStyle": "forest",
       "isNew": false,
       "isPopular": true,
@@ -14417,7 +14417,7 @@
       "pdfPrice": 50,
       "videoPrice": 50,
       "sections": [
-        "Продвинутый"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -15285,12 +15285,12 @@
       "slug": "library-ya-pro-rok-angel-hranitel",
       "artist": "Я про рок",
       "title": "Ангел-хранитель",
-      "level": "Продвинутый",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 3,
+      "difficulty": 1,
       "coverStyle": "forest",
       "isNew": false,
       "isPopular": true,
@@ -15299,7 +15299,7 @@
       "pdfPrice": 50,
       "videoPrice": 50,
       "sections": [
-        "Продвинутый"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -16892,12 +16892,12 @@
       "slug": "library-dabro-yunost",
       "artist": "Dabro",
       "title": "Юность",
-      "level": "Продвинутый",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 3,
+      "difficulty": 1,
       "coverStyle": "forest",
       "isNew": false,
       "isPopular": true,
@@ -16906,7 +16906,7 @@
       "pdfPrice": 50,
       "videoPrice": 50,
       "sections": [
-        "Продвинутый"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -17540,7 +17540,7 @@
       "slug": "library-george-michael-careless-whisper",
       "artist": "George Michael",
       "title": "Careless Whisper",
-      "level": "Фингерстайл",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [
         "Фингерстайл",
@@ -17548,7 +17548,7 @@
       ],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 4,
+      "difficulty": 1,
       "coverStyle": "forest",
       "isNew": false,
       "isPopular": true,
@@ -17557,7 +17557,7 @@
       "pdfPrice": 129,
       "videoPrice": 258,
       "sections": [
-        "Фингерстайл"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -18509,7 +18509,7 @@
       "slug": "library-joan-osborne-one-of-us",
       "artist": "Joan Osborne",
       "title": "One of Us",
-      "level": "Фингерстайл",
+      "level": "Начинающий",
       "description": "Текстовый PDF-разбор песни с понятной структурой и материалами для самостоятельной практики.",
       "features": [
         "Фингерстайл",
@@ -18517,7 +18517,7 @@
       ],
       "keyName": "Оригинал",
       "barre": false,
-      "difficulty": 4,
+      "difficulty": 1,
       "coverStyle": "forest",
       "isNew": false,
       "isPopular": true,
@@ -18526,7 +18526,7 @@
       "pdfPrice": 129,
       "videoPrice": 258,
       "sections": [
-        "Фингерстайл"
+        "Начинающий"
       ],
       "isFree": false
     },
@@ -20195,7 +20195,7 @@
       "difficulty": 1,
       "coverStyle": "forest",
       "isNew": false,
-      "isPopular": false,
+      "isPopular": true,
       "popularity": 0,
       "createdAt": "2026-08-16T00:00:00.000Z",
       "pdfPrice": 25,
