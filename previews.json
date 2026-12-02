@@ -1,7 +1,25 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T12:17:02.161Z",
+  "updatedAt": "2026-12-02T11:21:11.285Z",
   "tracks": {
+    "54": {
+      "artist": "Алла Пугачёва",
+      "title": "Айсберг",
+      "videoId": "SRnNB0ne8GU",
+      "start": 0,
+      "source": "musicbrainz-recording-free-stream",
+      "recording": "https://musicbrainz.org/recording/040556f3-98f1-4bb3-893b-f58125d14569",
+      "verifiedAt": "2026-12-02T11:21:11.007Z"
+    },
+    "55": {
+      "artist": "Алла Пугачёва",
+      "title": "Куда уходит детство",
+      "videoId": "oWUkuDUHVu8",
+      "start": 0,
+      "source": "musicbrainz-recording-free-stream",
+      "recording": "https://musicbrainz.org/recording/4ac6ae80-a9b5-4bb7-9f11-205addb2a131",
+      "verifiedAt": "2026-12-02T11:21:08.013Z"
+    },
     "165": {
       "artist": "ВИА Гра",
       "title": "Попытка №5",
@@ -379,9 +397,54 @@
       "checkedAt": "2026-11-30T23:42:14.919Z",
       "found": false
     },
+    "54": {
+      "signature": "алла пугачева|аисберг",
+      "checkedAt": "2026-12-02T11:21:11.007Z",
+      "found": true
+    },
+    "55": {
+      "signature": "алла пугачева|куда уходит детство",
+      "checkedAt": "2026-12-02T11:21:08.013Z",
+      "found": true
+    },
+    "56": {
+      "signature": "алла пугачева|осторожно листопад",
+      "checkedAt": "2026-12-02T11:21:04.986Z",
+      "found": false
+    },
+    "57": {
+      "signature": "алла пугачева|первыи поцелуи",
+      "checkedAt": "2026-12-02T11:21:01.999Z",
+      "found": false
+    },
+    "58": {
+      "signature": "алсу|весна",
+      "checkedAt": "2026-12-02T11:21:00.657Z",
+      "found": false
+    },
+    "59": {
+      "signature": "алсу|все равно",
+      "checkedAt": "2026-12-02T11:20:56.366Z",
+      "found": false
+    },
+    "60": {
+      "signature": "алсу|иногда",
+      "checkedAt": "2026-12-02T11:20:51.486Z",
+      "found": false
+    },
     "61": {
       "signature": "амега|лететь",
       "checkedAt": "2026-11-27T02:26:47.151Z",
+      "found": false
+    },
+    "62": {
+      "signature": "андреи алексин|малолетние шалавы",
+      "checkedAt": "2026-12-02T11:20:43.887Z",
+      "found": false
+    },
+    "63": {
+      "signature": "андреи губин|девушки как звезды",
+      "checkedAt": "2026-12-02T11:20:39.277Z",
       "found": false
     },
     "64": {
@@ -394,14 +457,74 @@
       "checkedAt": "2026-11-30T23:41:48.796Z",
       "found": false
     },
+    "66": {
+      "signature": "андреи губин|птица",
+      "checkedAt": "2026-12-02T11:20:33.047Z",
+      "found": false
+    },
+    "67": {
+      "signature": "андреи губин|танцы",
+      "checkedAt": "2026-12-02T11:20:13.532Z",
+      "found": false
+    },
+    "68": {
+      "signature": "антон токарев|седьмои лепесток",
+      "checkedAt": "2026-12-02T11:20:06.039Z",
+      "found": false
+    },
     "69": {
       "signature": "ария|беспечныи ангел",
       "checkedAt": "2026-11-27T02:26:45.628Z",
       "found": false
     },
+    "70": {
+      "signature": "ария|возьми мое сердце",
+      "checkedAt": "2026-12-02T11:19:59.839Z",
+      "found": false
+    },
+    "71": {
+      "signature": "ария|встань страх преодолеи",
+      "checkedAt": "2026-12-02T11:19:52.145Z",
+      "found": false
+    },
+    "72": {
+      "signature": "ария|герои асфальта",
+      "checkedAt": "2026-12-02T11:19:44.462Z",
+      "found": false
+    },
+    "73": {
+      "signature": "ария|грязь",
+      "checkedAt": "2026-12-02T11:19:40.167Z",
+      "found": false
+    },
+    "74": {
+      "signature": "ария|закат",
+      "checkedAt": "2026-12-02T11:19:36.839Z",
+      "found": false
+    },
+    "75": {
+      "signature": "ария|замкнутыи круг",
+      "checkedAt": "2026-12-02T11:19:17.280Z",
+      "found": false
+    },
+    "76": {
+      "signature": "ария|осколок льда",
+      "checkedAt": "2026-12-02T11:19:07.069Z",
+      "found": false
+    },
     "77": {
       "signature": "ария|потерянныи раи",
       "checkedAt": "2026-11-28T20:34:52.734Z",
+      "found": false
+    },
+    "78": {
+      "signature": "ария|там высоко",
+      "checkedAt": "2026-12-02T11:19:02.211Z",
+      "found": false
+    },
+    "79": {
+      "signature": "ария|улица роз",
+      "checkedAt": "2026-12-02T11:18:57.461Z",
       "found": false
     },
     "80": {
@@ -414,9 +537,29 @@
       "checkedAt": "2026-11-27T02:26:30.239Z",
       "found": false
     },
+    "82": {
+      "signature": "ахра|карие глаза",
+      "checkedAt": "2026-12-02T11:18:52.962Z",
+      "found": false
+    },
     "83": {
       "signature": "баста|выпускнои",
       "checkedAt": "2026-11-27T02:26:19.396Z",
+      "found": false
+    },
+    "84": {
+      "signature": "баста|где ты теперь и с кем feat hammali navai",
+      "checkedAt": "2026-12-02T11:18:52.834Z",
+      "found": false
+    },
+    "85": {
+      "signature": "баста|моя вселенная feat tati",
+      "checkedAt": "2026-12-02T11:18:33.136Z",
+      "found": false
+    },
+    "86": {
+      "signature": "баста|моя игра",
+      "checkedAt": "2026-12-02T11:18:31.792Z",
       "found": false
     },
     "87": {
@@ -5572,6 +5715,6 @@
   },
   "summary": {
     "catalogSize": 1125,
-    "verifiedVideos": 36
+    "verifiedVideos": 38
   }
 }
