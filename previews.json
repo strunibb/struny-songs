@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T13:52:49.699Z",
+  "updatedAt": "2026-12-04T08:42:09.918Z",
   "tracks": {
     "54": {
       "artist": "Алла Пугачёва",
@@ -337,9 +337,44 @@
     }
   },
   "attempts": {
+    "1": {
+      "signature": "25 17|жду чуда",
+      "checkedAt": "2026-12-04T08:42:09.649Z",
+      "found": false
+    },
     "2": {
       "signature": "25 17|никто не сможет меня остановить",
       "checkedAt": "2026-11-30T23:42:45.881Z",
+      "found": false
+    },
+    "3": {
+      "signature": "25 17|я никогда не видел моря",
+      "checkedAt": "2026-12-04T08:42:05.155Z",
+      "found": false
+    },
+    "4": {
+      "signature": "5 nizza|весна",
+      "checkedAt": "2026-12-04T08:42:00.752Z",
+      "found": false
+    },
+    "5": {
+      "signature": "5 nizza|зима",
+      "checkedAt": "2026-12-04T08:41:57.648Z",
+      "found": false
+    },
+    "6": {
+      "signature": "5 nizza|моя ямаика",
+      "checkedAt": "2026-12-04T08:41:56.140Z",
+      "found": false
+    },
+    "7": {
+      "signature": "5 nizza|стрела",
+      "checkedAt": "2026-12-04T08:41:54.641Z",
+      "found": false
+    },
+    "8": {
+      "signature": "5 nizza|ты кидал",
+      "checkedAt": "2026-12-04T08:41:50.040Z",
       "found": false
     },
     "9": {
@@ -352,14 +387,59 @@
       "checkedAt": "2026-11-28T20:35:12.284Z",
       "found": false
     },
+    "11": {
+      "signature": "7б|неизвестныи солдат",
+      "checkedAt": "2026-12-04T08:41:47.034Z",
+      "found": false
+    },
     "12": {
       "signature": "7б|осень",
       "checkedAt": "2026-11-30T23:42:39.725Z",
       "found": false
     },
+    "13": {
+      "signature": "7б|последнии герои",
+      "checkedAt": "2026-12-04T08:41:42.650Z",
+      "found": false
+    },
     "14": {
       "signature": "агата кристи|как на воине",
       "checkedAt": "2026-11-27T02:27:25.773Z",
+      "found": false
+    },
+    "15": {
+      "signature": "агата кристи|сказочная таига",
+      "checkedAt": "2026-12-04T08:41:39.623Z",
+      "found": false
+    },
+    "16": {
+      "signature": "аквариум|2 12 85 06",
+      "checkedAt": "2026-12-04T08:41:35.037Z",
+      "found": false
+    },
+    "17": {
+      "signature": "аквариум|25 к 10",
+      "checkedAt": "2026-12-04T08:41:33.685Z",
+      "found": false
+    },
+    "18": {
+      "signature": "аквариум|город золотои",
+      "checkedAt": "2026-12-04T08:41:29.036Z",
+      "found": false
+    },
+    "19": {
+      "signature": "аквариум|мертвые",
+      "checkedAt": "2026-12-04T08:41:26.038Z",
+      "found": false
+    },
+    "20": {
+      "signature": "аквариум|поезд в огне",
+      "checkedAt": "2026-12-04T08:41:24.547Z",
+      "found": false
+    },
+    "21": {
+      "signature": "аквариум|рок н ролл мертв",
+      "checkedAt": "2026-12-04T08:41:16.979Z",
       "found": false
     },
     "22": {
