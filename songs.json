@@ -26913,6 +26913,30 @@
       "videoPrice": 149,
       "videoAvailable": true,
       "isFree": false
+    },
+    {
+      "id": 1126,
+      "slug": "song-1126-mashina-vremeni-razgovor-v-poezde",
+      "artist": "Машина времени",
+      "title": "Разговор в поезде",
+      "level": "Начинающий",
+      "sections": [
+        "Начинающий"
+      ],
+      "description": "Материалы для разбора песни уточняются.",
+      "features": [],
+      "keyName": "Не указана",
+      "barre": null,
+      "difficulty": 1,
+      "coverStyle": "ocean",
+      "isNew": true,
+      "isPopular": true,
+      "popularity": 0,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "pdfPrice": 25,
+      "videoPrice": 25,
+      "videoAvailable": false,
+      "isFree": false
     }
   ]
 }
