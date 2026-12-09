@@ -26937,6 +26937,30 @@
       "videoPrice": 25,
       "videoAvailable": false,
       "isFree": false
+    },
+    {
+      "id": 1127,
+      "slug": "song-1127-chizh-co-o-lyubvi",
+      "artist": "Чиж & Co",
+      "title": "О любви",
+      "level": "Начинающий",
+      "sections": [
+        "Начинающий"
+      ],
+      "description": "Материалы для разбора песни уточняются.",
+      "features": [],
+      "keyName": "Не указана",
+      "barre": null,
+      "difficulty": 1,
+      "coverStyle": "ocean",
+      "isNew": true,
+      "isPopular": false,
+      "popularity": 0,
+      "createdAt": "2026-12-09T00:00:00.000Z",
+      "pdfPrice": 25,
+      "videoPrice": 25,
+      "videoAvailable": false,
+      "isFree": false
     }
   ]
 }
