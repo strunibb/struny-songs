@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T07:10:00.219Z",
+  "updatedAt": "2026-12-09T22:26:44.477Z",
   "dates": {
     "1": {
       "date": "2010",
@@ -6169,6 +6169,22 @@
       "artist": "Чай вдвоём",
       "title": "День рождения",
       "confidence": "musicbrainz-exact"
+    },
+    "1126": {
+      "date": "1987",
+      "precision": "year",
+      "source": "https://musicbrainz.org/recording/c997293a-41f5-4793-81eb-54caf4913175",
+      "artist": "Машина времени",
+      "title": "Разговор в поезде",
+      "confidence": "musicbrainz-exact"
+    },
+    "1127": {
+      "date": "1995",
+      "precision": "year",
+      "source": "https://musicbrainz.org/recording/f7745dbb-f957-4423-9147-e810d57fb39e",
+      "artist": "Чиж & Co",
+      "title": "О любви",
+      "confidence": "musicbrainz-exact"
     }
   },
   "attempts": {
@@ -10409,7 +10425,7 @@
     },
     "848": {
       "signature": "mayot|море",
-      "checkedAt": "2026-11-18T17:38:06.971Z",
+      "checkedAt": "2026-12-09T22:26:44.185Z",
       "found": false
     },
     "849": {
@@ -10429,7 +10445,7 @@
     },
     "852": {
       "signature": "miyagi|бонни",
-      "checkedAt": "2026-11-18T17:37:55.450Z",
+      "checkedAt": "2026-12-09T22:26:42.731Z",
       "found": false
     },
     "853": {
@@ -10439,12 +10455,12 @@
     },
     "854": {
       "signature": "miyagi эндшпиль|именно та",
-      "checkedAt": "2026-11-18T17:37:52.552Z",
+      "checkedAt": "2026-12-09T22:26:34.164Z",
       "found": false
     },
     "855": {
       "signature": "miyagi эндшпиль|люби меня feat симптом",
-      "checkedAt": "2026-11-18T17:37:43.925Z",
+      "checkedAt": "2026-12-09T22:26:32.713Z",
       "found": false
     },
     "856": {
@@ -10454,12 +10470,12 @@
     },
     "857": {
       "signature": "miyagi эндшпиль|bounty",
-      "checkedAt": "2026-11-18T17:37:33.863Z",
+      "checkedAt": "2026-12-09T22:26:24.154Z",
       "found": false
     },
     "858": {
       "signature": "miyagi andy panda|fire man",
-      "checkedAt": "2026-11-18T17:37:32.411Z",
+      "checkedAt": "2026-12-09T22:26:22.703Z",
       "found": false
     },
     "859": {
@@ -10469,7 +10485,7 @@
     },
     "860": {
       "signature": "morgenshtern|мне пох feat клава кока",
-      "checkedAt": "2026-11-18T17:37:29.521Z",
+      "checkedAt": "2026-12-09T22:26:14.167Z",
       "found": false
     },
     "861": {
@@ -10494,12 +10510,12 @@
     },
     "865": {
       "signature": "mot dose|10 баллов",
-      "checkedAt": "2026-11-18T17:37:00.748Z",
+      "checkedAt": "2026-12-09T22:26:12.707Z",
       "found": false
     },
     "866": {
       "signature": "mot dose|не бруклин",
-      "checkedAt": "2026-11-18T17:36:59.414Z",
+      "checkedAt": "2026-12-09T22:26:04.153Z",
       "found": false
     },
     "867": {
@@ -10534,7 +10550,7 @@
     },
     "873": {
       "signature": "nirvana|rape me",
-      "checkedAt": "2026-11-18T17:36:29.133Z",
+      "checkedAt": "2026-12-09T22:26:02.739Z",
       "found": false
     },
     "874": {
@@ -10569,7 +10585,7 @@
     },
     "880": {
       "signature": "noize mc|зеленыи мои любимыи цвет",
-      "checkedAt": "2026-11-18T17:35:23.213Z",
+      "checkedAt": "2026-12-09T22:25:54.147Z",
       "found": false
     },
     "881": {
@@ -10594,7 +10610,7 @@
     },
     "885": {
       "signature": "og buda|гриша сироткин",
-      "checkedAt": "2026-11-18T17:34:54.489Z",
+      "checkedAt": "2026-12-09T22:25:52.712Z",
       "found": false
     },
     "886": {
@@ -10639,7 +10655,7 @@
     },
     "894": {
       "signature": "ramin djawadi|game of thrones main title",
-      "checkedAt": "2026-11-18T08:35:02.944Z",
+      "checkedAt": "2026-12-09T22:25:44.145Z",
       "found": false
     },
     "895": {
@@ -10669,7 +10685,7 @@
     },
     "900": {
       "signature": "rauf faik|если тебе будет грустно",
-      "checkedAt": "2026-11-18T08:34:25.823Z",
+      "checkedAt": "2026-12-09T22:25:42.706Z",
       "found": false
     },
     "901": {
@@ -10704,7 +10720,7 @@
     },
     "907": {
       "signature": "robin schulz feat francesco yates|sugar",
-      "checkedAt": "2026-11-18T08:33:26.166Z",
+      "checkedAt": "2026-12-09T22:25:34.290Z",
       "found": false
     },
     "908": {
@@ -10744,7 +10760,7 @@
     },
     "915": {
       "signature": "shawn mendes camila cabello|senorita",
-      "checkedAt": "2026-11-18T08:32:45.974Z",
+      "checkedAt": "2026-12-09T22:25:32.880Z",
       "found": false
     },
     "916": {
@@ -10754,7 +10770,7 @@
     },
     "917": {
       "signature": "sirotkin|август",
-      "checkedAt": "2026-11-18T08:32:35.732Z",
+      "checkedAt": "2026-12-09T22:25:24.138Z",
       "found": false
     },
     "918": {
@@ -10764,7 +10780,7 @@
     },
     "919": {
       "signature": "slava marlow|я не могу тебя наити",
-      "checkedAt": "2026-11-18T08:32:25.688Z",
+      "checkedAt": "2026-12-09T22:25:22.692Z",
       "found": false
     },
     "920": {
@@ -10804,7 +10820,7 @@
     },
     "927": {
       "signature": "t fest|cayendo feat дора",
-      "checkedAt": "2026-11-18T08:32:01.246Z",
+      "checkedAt": "2026-12-09T22:25:14.142Z",
       "found": false
     },
     "928": {
@@ -11796,10 +11812,20 @@
       "signature": "чаи вдвоем|день рождения",
       "checkedAt": "2026-11-29T16:30:36.132Z",
       "found": true
+    },
+    "1126": {
+      "signature": "машина времени|разговор в поезде",
+      "checkedAt": "2026-12-09T22:25:12.717Z",
+      "found": true
+    },
+    "1127": {
+      "signature": "чиж co|о любви",
+      "checkedAt": "2026-12-09T22:25:04.785Z",
+      "found": true
     }
   },
   "summary": {
-    "catalogSize": 1125,
-    "verifiedDates": 771
+    "catalogSize": 1127,
+    "verifiedDates": 773
   }
 }
