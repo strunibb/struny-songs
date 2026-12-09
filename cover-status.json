@@ -5594,12 +5594,22 @@
       "signature": "v2-apple-ru-us|чаи вдвоем день рождения",
       "at": "2026-11-29T12:13:14.910Z",
       "found": true
+    },
+    "1126": {
+      "signature": "v2-apple-ru-us|машина времени разговор в поезде",
+      "at": "2026-12-09T13:43:20.505Z",
+      "found": true
+    },
+    "1127": {
+      "signature": "v2-apple-ru-us|чиж and co о любви",
+      "at": "2026-12-09T13:43:19.315Z",
+      "found": true
     }
   },
-  "updatedAt": "2026-12-09T01:44:02.392Z",
+  "updatedAt": "2026-12-09T13:43:46.372Z",
   "summary": {
-    "total": 1125,
-    "covers": 868,
+    "total": 1127,
+    "covers": 870,
     "withoutVerifiedCover": 257
   }
 }
