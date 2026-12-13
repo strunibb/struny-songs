@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T18:04:04.892Z",
+  "updatedAt": "2026-12-13T23:45:35.742Z",
   "covers": {
     "1": {
       "url": "https://coverartarchive.org/release/e2ddc9e6-4540-4ace-8e16-c8129b749202/38255140400-500.jpg",
@@ -1072,6 +1072,13 @@
       "title": "Попытка №5",
       "album": "ВИА Гра. Всё лучшее в одном",
       "origin": "apple-exact"
+    },
+    "167": {
+      "url": "https://coverartarchive.org/release/24510af3-d86a-4102-afd7-6f0be026c1ff/24724337297-500.jpg",
+      "source": "https://musicbrainz.org/release-group/64ad5a4d-8767-4b0b-b5b1-3e75a032f70f",
+      "artist": "Виктор Салтыков",
+      "title": "Белая ночь",
+      "origin": "musicbrainz-exact"
     },
     "168": {
       "url": "https://coverartarchive.org/release/b8bb6011-bc19-4e64-bcfa-a5bcabc1dae8/39538482458-500.jpg",
