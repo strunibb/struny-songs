@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T11:10:59.634Z",
+  "updatedAt": "2026-12-15T08:44:16.037Z",
   "covers": {
     "1": {
       "url": "https://coverartarchive.org/release/e2ddc9e6-4540-4ace-8e16-c8129b749202/38255140400-500.jpg",
@@ -3432,6 +3432,14 @@
       "source": "https://musicbrainz.org/release-group/4ec7ec43-96b6-4566-b330-2c2ca9c317ab",
       "artist": "Сектор Газа",
       "title": "Казачья",
+      "origin": "musicbrainz-exact",
+      "album": "Вой на луну: лучшее и неизданное"
+    },
+    "562": {
+      "url": "https://coverartarchive.org/release/de9bfb0f-d986-4f1c-88d1-cf4311484c61/12178977761-500.jpg",
+      "source": "https://musicbrainz.org/release-group/4ec7ec43-96b6-4566-b330-2c2ca9c317ab",
+      "artist": "Сектор Газа",
+      "title": "Колхозный панк",
       "origin": "musicbrainz-exact",
       "album": "Вой на луну: лучшее и неизданное"
     },
