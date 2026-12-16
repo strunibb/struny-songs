@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T04:08:17.113Z",
+  "updatedAt": "2026-12-16T15:19:33.221Z",
   "covers": {
     "1": {
       "url": "https://coverartarchive.org/release/e2ddc9e6-4540-4ace-8e16-c8129b749202/38255140400-500.jpg",
@@ -3156,6 +3156,14 @@
       "title": "Чудо",
       "origin": "musicbrainz-exact",
       "album": "Музыка. Ру 16"
+    },
+    "508": {
+      "url": "https://coverartarchive.org/release/30df765f-3fae-4949-b894-5eef24fc46f7/37949176214-500.jpg",
+      "source": "https://musicbrainz.org/release-group/c6153ef8-f879-4709-967e-4cece59fdba5",
+      "artist": "Олег Газманов",
+      "title": "Офицеры",
+      "origin": "musicbrainz-exact",
+      "album": "Морячка"
     },
     "511": {
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d1/3d/2a/d13d2aa5-dfb9-08f5-0aea-417019ebb249/cover.jpg/600x600bb.jpg",
