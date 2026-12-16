@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T15:19:33.221Z",
+  "updatedAt": "2026-12-16T22:50:35.072Z",
   "covers": {
     "1": {
       "url": "https://coverartarchive.org/release/e2ddc9e6-4540-4ace-8e16-c8129b749202/38255140400-500.jpg",
@@ -3474,6 +3474,14 @@
       "title": "Ночь перед Рождеством",
       "origin": "musicbrainz-exact",
       "album": "Сборник лучших песен"
+    },
+    "565": {
+      "url": "https://coverartarchive.org/release/bfc5f2c5-c7e4-4d70-805e-cf1a619c1f3b/20245354616-500.jpg",
+      "source": "https://musicbrainz.org/release-group/08b777d1-d83c-4d6d-bda9-4c27d3082c54",
+      "artist": "Сектор Газа",
+      "title": "Свидание",
+      "origin": "musicbrainz-exact",
+      "album": "Баллады 2"
     },
     "566": {
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/7b/a4/bb/7ba4bb0c-43b7-7ddc-a74f-02b8ee7d1a77/825646520374.jpg/600x600bb.jpg",
