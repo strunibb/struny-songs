@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T08:44:16.037Z",
+  "updatedAt": "2026-12-16T04:08:17.113Z",
   "covers": {
     "1": {
       "url": "https://coverartarchive.org/release/e2ddc9e6-4540-4ace-8e16-c8129b749202/38255140400-500.jpg",
@@ -1927,6 +1927,14 @@
       "title": "Легенда",
       "album": "Легенда",
       "origin": "apple-exact"
+    },
+    "318": {
+      "url": "https://coverartarchive.org/release/42b3e7b3-f8c4-40c5-a3da-d04fc1864635/20951696156-500.jpg",
+      "source": "https://musicbrainz.org/release-group/380716f7-e43f-326f-ae4e-f94795b1839a",
+      "artist": "Кино",
+      "title": "Малыш",
+      "origin": "musicbrainz-exact",
+      "album": "Легенды русского рока. Выпуск 2"
     },
     "319": {
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c0/f0/29/c0f029e5-9db3-a872-32ed-a4a8a1f57483/cover.jpg/600x600bb.jpg",
