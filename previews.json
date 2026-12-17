@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T01:05:21.374Z",
+  "updatedAt": "2026-12-17T07:49:01.307Z",
   "tracks": {
     "54": {
       "artist": "Алла Пугачёва",
@@ -239,6 +239,24 @@
       "source": "musicbrainz-recording-free-stream",
       "recording": "https://musicbrainz.org/recording/00280126-4ae7-4eab-89ad-18556d9e3dde",
       "verifiedAt": "2026-11-21T15:41:21.128Z"
+    },
+    "803": {
+      "artist": "Justin Bieber",
+      "title": "What Do You Mean",
+      "videoId": "DcDbKDAb7go",
+      "start": 0,
+      "source": "musicbrainz-recording-free-stream",
+      "recording": "https://musicbrainz.org/recording/77af5f95-4c6f-4bb9-805a-85088a9c27fd",
+      "verifiedAt": "2026-12-17T07:46:56.822Z"
+    },
+    "810": {
+      "artist": "Lilly Wood & The Prick",
+      "title": "Prayer in C",
+      "videoId": "EpU-u3N7UFs",
+      "start": 0,
+      "source": "musicbrainz-recording-free-stream",
+      "recording": "https://musicbrainz.org/recording/970582e7-6dd1-49c7-883f-4cdc2abad5b2",
+      "verifiedAt": "2026-12-17T07:45:50.783Z"
     },
     "822": {
       "artist": "Lizer",
@@ -4266,17 +4284,17 @@
     },
     "786": {
       "signature": "james lord pierpont|jingle bells",
-      "checkedAt": "2026-11-21T15:39:51.046Z",
+      "checkedAt": "2026-12-17T07:49:00.884Z",
       "found": false
     },
     "787": {
       "signature": "jazmin bean|princess castle",
-      "checkedAt": "2026-11-21T15:39:43.328Z",
+      "checkedAt": "2026-12-17T07:48:41.142Z",
       "found": false
     },
     "788": {
       "signature": "jazzdauren|дарите женщинам цветы",
-      "checkedAt": "2026-11-21T15:39:41.807Z",
+      "checkedAt": "2026-12-17T07:48:40.957Z",
       "found": false
     },
     "789": {
@@ -4291,17 +4309,17 @@
     },
     "791": {
       "signature": "john williams|hedwig s theme",
-      "checkedAt": "2026-11-21T15:39:18.693Z",
+      "checkedAt": "2026-12-17T07:48:21.210Z",
       "found": false
     },
     "792": {
       "signature": "jony|воздушныи сарафан",
-      "checkedAt": "2026-11-21T15:38:58.992Z",
+      "checkedAt": "2026-12-17T07:48:13.560Z",
       "found": false
     },
     "793": {
       "signature": "jony|как любовь твою понять feat anna asti",
-      "checkedAt": "2026-11-21T15:38:58.843Z",
+      "checkedAt": "2026-12-17T07:48:08.926Z",
       "found": false
     },
     "794": {
@@ -4311,37 +4329,37 @@
     },
     "795": {
       "signature": "jony|комета",
-      "checkedAt": "2026-11-21T15:38:37.635Z",
+      "checkedAt": "2026-12-17T07:48:08.747Z",
       "found": false
     },
     "796": {
       "signature": "jony|красивая",
-      "checkedAt": "2026-11-21T15:38:31.607Z",
+      "checkedAt": "2026-12-17T07:47:49.445Z",
       "found": false
     },
     "797": {
       "signature": "jony|мир сошел с ума",
-      "checkedAt": "2026-11-21T15:38:26.905Z",
+      "checkedAt": "2026-12-17T07:47:47.499Z",
       "found": false
     },
     "798": {
       "signature": "jony|никак",
-      "checkedAt": "2026-11-21T15:38:21.228Z",
+      "checkedAt": "2026-12-17T07:47:42.682Z",
       "found": false
     },
     "799": {
       "signature": "jony|помню",
-      "checkedAt": "2026-11-21T07:43:50.614Z",
+      "checkedAt": "2026-12-17T07:47:22.956Z",
       "found": false
     },
     "800": {
       "signature": "jony|титры",
-      "checkedAt": "2026-11-21T07:43:49.106Z",
+      "checkedAt": "2026-12-17T07:47:21.435Z",
       "found": false
     },
     "801": {
       "signature": "jony feduk|лето",
-      "checkedAt": "2026-11-21T07:43:42.994Z",
+      "checkedAt": "2026-12-17T07:47:16.618Z",
       "found": false
     },
     "802": {
@@ -4351,32 +4369,32 @@
     },
     "803": {
       "signature": "justin bieber|what do you mean",
-      "checkedAt": "2026-11-21T07:43:22.990Z",
-      "found": false
+      "checkedAt": "2026-12-17T07:46:56.822Z",
+      "found": true
     },
     "804": {
       "signature": "kentukki|замигает свет",
-      "checkedAt": "2026-11-21T07:43:15.401Z",
+      "checkedAt": "2026-12-17T07:46:40.156Z",
       "found": false
     },
     "805": {
       "signature": "klaus badelt|he s a pirate",
-      "checkedAt": "2026-11-21T07:43:10.676Z",
+      "checkedAt": "2026-12-17T07:46:29.272Z",
       "found": false
     },
     "806": {
       "signature": "ksb muzic|баратрум",
-      "checkedAt": "2026-11-21T07:43:03.212Z",
+      "checkedAt": "2026-12-17T07:46:21.897Z",
       "found": false
     },
     "807": {
       "signature": "ksb muzic|осень",
-      "checkedAt": "2026-11-21T07:43:00.169Z",
+      "checkedAt": "2026-12-17T07:46:15.331Z",
       "found": false
     },
     "808": {
       "signature": "led zeppelin|immigrant song",
-      "checkedAt": "2026-11-21T07:42:57.162Z",
+      "checkedAt": "2026-12-17T07:46:10.512Z",
       "found": false
     },
     "809": {
@@ -4386,22 +4404,22 @@
     },
     "810": {
       "signature": "lilly wood the prick|prayer in c",
-      "checkedAt": "2026-11-21T07:42:48.320Z",
-      "found": false
+      "checkedAt": "2026-12-17T07:45:50.783Z",
+      "found": true
     },
     "811": {
       "signature": "limp bizkit|behind blue eyes",
-      "checkedAt": "2026-11-21T07:42:43.521Z",
+      "checkedAt": "2026-12-17T07:45:44.447Z",
       "found": false
     },
     "812": {
       "signature": "linkin park|crawling",
-      "checkedAt": "2026-11-21T07:42:39.135Z",
+      "checkedAt": "2026-12-17T07:45:24.736Z",
       "found": false
     },
     "813": {
       "signature": "linkin park|faint",
-      "checkedAt": "2026-11-21T07:42:31.462Z",
+      "checkedAt": "2026-12-17T07:45:17.036Z",
       "found": false
     },
     "814": {
@@ -4416,12 +4434,12 @@
     },
     "816": {
       "signature": "lizer|быстро повзрослел",
-      "checkedAt": "2026-11-21T07:42:05.443Z",
+      "checkedAt": "2026-12-17T07:45:10.732Z",
       "found": false
     },
     "817": {
       "signature": "lizer|в жизни так бывает",
-      "checkedAt": "2026-11-21T07:41:57.879Z",
+      "checkedAt": "2026-12-17T07:44:51.099Z",
       "found": false
     },
     "818": {
@@ -5957,6 +5975,6 @@
   },
   "summary": {
     "catalogSize": 1127,
-    "verifiedVideos": 41
+    "verifiedVideos": 43
   }
 }
