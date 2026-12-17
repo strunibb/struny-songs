@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T09:09:59.346Z",
+  "updatedAt": "2026-12-17T15:50:08.022Z",
   "covers": {
     "1": {
       "url": "https://coverartarchive.org/release/e2ddc9e6-4540-4ace-8e16-c8129b749202/38255140400-500.jpg",
@@ -3154,7 +3154,8 @@
       "source": "https://musicbrainz.org/release-group/c1d32bf1-e37e-4069-93bd-f5685b3339e5",
       "artist": "Нюша",
       "title": "Цунами",
-      "origin": "musicbrainz-exact"
+      "origin": "musicbrainz-exact",
+      "album": "Союз 55"
     },
     "507": {
       "url": "https://coverartarchive.org/release/58b840e2-177f-45b8-abd8-390a03768c05/39613746825-500.jpg",
