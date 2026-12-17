@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T02:59:16.398Z",
+  "updatedAt": "2026-12-17T09:09:59.346Z",
   "covers": {
     "1": {
       "url": "https://coverartarchive.org/release/e2ddc9e6-4540-4ace-8e16-c8129b749202/38255140400-500.jpg",
@@ -3149,6 +3149,13 @@
       "origin": "musicbrainz-exact",
       "album": "Выбирать чудо"
     },
+    "506": {
+      "url": "https://coverartarchive.org/release/1ff1fa70-b7dc-45c9-be22-759726d78078/28380134706-500.jpg",
+      "source": "https://musicbrainz.org/release-group/c1d32bf1-e37e-4069-93bd-f5685b3339e5",
+      "artist": "Нюша",
+      "title": "Цунами",
+      "origin": "musicbrainz-exact"
+    },
     "507": {
       "url": "https://coverartarchive.org/release/58b840e2-177f-45b8-abd8-390a03768c05/39613746825-500.jpg",
       "source": "https://musicbrainz.org/release-group/3f6b9eec-7284-46c7-9fbf-8944831bafe7",
@@ -4728,6 +4735,22 @@
       "album": "Feel Good Inc - EP",
       "origin": "apple-exact"
     },
+    "753": {
+      "url": "https://coverartarchive.org/release/f3a25ec7-da4e-3cb9-8a0f-d6f61a0a4ac1/10545871859-500.jpg",
+      "source": "https://musicbrainz.org/release-group/96636bc5-2799-32a8-a273-1e93771e811b",
+      "artist": "Green Day",
+      "title": "American Idiot",
+      "origin": "musicbrainz-exact",
+      "album": "Bullet in a Bible"
+    },
+    "754": {
+      "url": "https://coverartarchive.org/release/ba2ca71d-6491-4b40-868a-f931e0ea2a49/16572915719.jpg",
+      "source": "https://musicbrainz.org/release-group/4a72d24c-c1b8-457e-94ca-7fa1df3eb3a3",
+      "artist": "Green Day",
+      "title": "Boulevard of Broken Dreams",
+      "origin": "musicbrainz-exact",
+      "album": "Awesome as Fuck"
+    },
     "755": {
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d1/0d/a4/d10da4d8-cd8b-99ae-3064-7ff617cf1fd2/093624897613.jpg/600x600bb.jpg",
       "source": "https://music.apple.com/us/album/meet-me-on-the-roof/1478976850?i=1478976856&uo=4",
@@ -5309,6 +5332,13 @@
       "album": "Old Days",
       "origin": "apple-exact"
     },
+    "856": {
+      "url": "https://coverartarchive.org/release/1fe779a8-7a8a-44db-87a3-09fb6d553762/21334088049-500.jpg",
+      "source": "https://musicbrainz.org/release-group/7f94fe2c-d1a2-4294-8a8e-1c2c7840577b",
+      "artist": "Miyagi & Эндшпиль",
+      "title": "Фея",
+      "origin": "musicbrainz-exact"
+    },
     "857": {
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/02/08/21/020821df-6bfb-2db7-4a30-45e508910f60/cover.jpg/600x600bb.jpg",
       "source": "https://music.apple.com/ru/album/bounty/1696846459?i=1696846645&uo=4",
@@ -5800,6 +5830,14 @@
       "title": "And I Love Her",
       "album": "A Hard Day's Night",
       "origin": "apple-exact"
+    },
+    "931": {
+      "url": "https://coverartarchive.org/release/d370e57c-8c30-4828-8f83-5d98ea994145/2796177642-500.jpg",
+      "source": "https://musicbrainz.org/release-group/7e9abe51-9808-4f18-b88a-f40e9b31f303",
+      "artist": "The Beatles",
+      "title": "Back in the USSR",
+      "origin": "musicbrainz-exact",
+      "album": "Let It Be… Naked"
     },
     "932": {
       "url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/db/a2/7a/dba27a46-3685-508d-d32e-a0e73cc82251/00602567713296.rgb.jpg/600x600bb.jpg",
