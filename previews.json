@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T19:12:39.864Z",
+  "updatedAt": "2026-12-17T01:05:21.374Z",
   "tracks": {
     "54": {
       "artist": "Алла Пугачёва",
@@ -257,6 +257,24 @@
       "source": "musicbrainz-recording-free-stream",
       "recording": "https://musicbrainz.org/recording/4a81f6aa-db0b-4398-ada6-f2769b2136b7",
       "verifiedAt": "2026-11-21T07:41:31.822Z"
+    },
+    "842": {
+      "artist": "Maneskin",
+      "title": "I Wanna Be Your Slave",
+      "videoId": "yOb9Xaug35M",
+      "start": 0,
+      "source": "musicbrainz-recording-free-stream",
+      "recording": "https://musicbrainz.org/recording/44264800-60ea-49b6-a8e5-f0db1328be3e",
+      "verifiedAt": "2026-12-17T01:02:54.064Z"
+    },
+    "844": {
+      "artist": "Måneskin",
+      "title": "I Wanna Be Your Slave",
+      "videoId": "yOb9Xaug35M",
+      "start": 0,
+      "source": "musicbrainz-recording-free-stream",
+      "recording": "https://musicbrainz.org/recording/44264800-60ea-49b6-a8e5-f0db1328be3e",
+      "verifiedAt": "2026-12-17T01:02:46.517Z"
     },
     "913": {
       "artist": "Serebro",
@@ -4408,7 +4426,7 @@
     },
     "818": {
       "signature": "lizer|корабли",
-      "checkedAt": "2026-11-21T07:41:54.564Z",
+      "checkedAt": "2026-12-17T01:05:21.054Z",
       "found": false
     },
     "819": {
@@ -4418,12 +4436,12 @@
     },
     "820": {
       "signature": "lizer|мелочи feat highself",
-      "checkedAt": "2026-11-21T07:41:45.410Z",
+      "checkedAt": "2026-12-17T01:05:09.982Z",
       "found": false
     },
     "821": {
       "signature": "lizer|не ангел",
-      "checkedAt": "2026-11-21T07:41:40.752Z",
+      "checkedAt": "2026-12-17T01:04:50.277Z",
       "found": false
     },
     "822": {
@@ -4448,7 +4466,7 @@
     },
     "826": {
       "signature": "macan|за всех",
-      "checkedAt": "2026-11-21T00:14:21.198Z",
+      "checkedAt": "2026-12-17T01:04:44.324Z",
       "found": false
     },
     "827": {
@@ -4463,12 +4481,12 @@
     },
     "829": {
       "signature": "macan|маи",
-      "checkedAt": "2026-11-21T00:14:09.007Z",
+      "checkedAt": "2026-12-17T01:04:44.002Z",
       "found": false
     },
     "830": {
       "signature": "macan|маиами 2",
-      "checkedAt": "2026-11-21T00:14:04.283Z",
+      "checkedAt": "2026-12-17T01:04:24.330Z",
       "found": false
     },
     "831": {
@@ -4478,58 +4496,58 @@
     },
     "832": {
       "signature": "macan|первая буква имени",
-      "checkedAt": "2026-11-21T00:13:43.119Z",
+      "checkedAt": "2026-12-17T01:04:23.091Z",
       "found": false
     },
     "833": {
       "signature": "macan|плачь но не звони",
-      "checkedAt": "2026-11-21T00:13:37.020Z",
+      "checkedAt": "2026-12-17T01:04:11.856Z",
       "found": false
     },
     "834": {
       "signature": "macan|пьяное голосовое",
-      "checkedAt": "2026-11-21T00:13:32.423Z",
+      "checkedAt": "2026-12-17T01:03:52.141Z",
       "found": false
     },
     "835": {
       "signature": "macan|се ля ви",
-      "checkedAt": "2026-11-21T00:13:31.210Z",
+      "checkedAt": "2026-12-17T01:03:50.650Z",
       "found": false
     },
     "836": {
       "signature": "macan|я пытался любить тебя",
-      "checkedAt": "2026-11-21T00:13:26.203Z",
+      "checkedAt": "2026-12-17T01:03:45.876Z",
       "found": false
     },
     "837": {
       "signature": "macan|ivl scirena",
-      "checkedAt": "2026-11-21T00:13:06.536Z",
+      "checkedAt": "2026-12-17T01:03:26.205Z",
       "found": false
     },
     "838": {
       "signature": "macan баста|пусть бог будет рядом",
-      "checkedAt": "2026-11-21T00:13:05.105Z",
+      "checkedAt": "2026-12-17T01:03:24.669Z",
       "found": false
     },
     "839": {
       "signature": "madk1d|дырки в штанах",
-      "checkedAt": "2026-11-21T00:13:00.437Z",
+      "checkedAt": "2026-12-17T01:03:20.057Z",
       "found": false
     },
     "840": {
       "signature": "madk1d|распять",
-      "checkedAt": "2026-11-21T00:12:54.342Z",
+      "checkedAt": "2026-12-17T01:03:17.049Z",
       "found": false
     },
     "841": {
       "signature": "madk1d|ты че обиделась feat темныи принц",
-      "checkedAt": "2026-11-21T00:12:54.215Z",
+      "checkedAt": "2026-12-17T01:03:13.774Z",
       "found": false
     },
     "842": {
       "signature": "maneskin|i wanna be your slave",
-      "checkedAt": "2026-11-21T00:12:34.542Z",
-      "found": false
+      "checkedAt": "2026-12-17T01:02:54.064Z",
+      "found": true
     },
     "843": {
       "signature": "maneskin|beggin",
@@ -4538,27 +4556,27 @@
     },
     "844": {
       "signature": "maneskin|i wanna be your slave",
-      "checkedAt": "2026-11-21T00:12:10.038Z",
-      "found": false
+      "checkedAt": "2026-12-17T01:02:46.517Z",
+      "found": true
     },
     "845": {
       "signature": "maneskin|zitti e buoni",
-      "checkedAt": "2026-11-21T00:11:50.359Z",
+      "checkedAt": "2026-12-17T01:02:39.262Z",
       "found": false
     },
     "846": {
       "signature": "mary gu|два выстрела feat mayot",
-      "checkedAt": "2026-11-21T00:11:42.884Z",
+      "checkedAt": "2026-12-17T01:02:28.070Z",
       "found": false
     },
     "847": {
       "signature": "mary gu|спасибо",
-      "checkedAt": "2026-11-21T00:11:38.181Z",
+      "checkedAt": "2026-12-17T01:02:27.921Z",
       "found": false
     },
     "848": {
       "signature": "mayot|море",
-      "checkedAt": "2026-11-21T00:11:28.562Z",
+      "checkedAt": "2026-12-17T01:02:08.227Z",
       "found": false
     },
     "849": {
@@ -4573,17 +4591,17 @@
     },
     "851": {
       "signature": "michael jackson|billie jean",
-      "checkedAt": "2026-11-20T18:03:47.218Z",
+      "checkedAt": "2026-12-17T01:02:06.983Z",
       "found": false
     },
     "852": {
       "signature": "miyagi|бонни",
-      "checkedAt": "2026-11-20T18:03:33.352Z",
+      "checkedAt": "2026-12-17T01:01:55.970Z",
       "found": false
     },
     "853": {
       "signature": "miyagi|по уши в тебя влюблен",
-      "checkedAt": "2026-11-20T18:03:31.799Z",
+      "checkedAt": "2026-12-17T01:01:55.810Z",
       "found": false
     },
     "854": {
@@ -5939,6 +5957,6 @@
   },
   "summary": {
     "catalogSize": 1127,
-    "verifiedVideos": 39
+    "verifiedVideos": 41
   }
 }
