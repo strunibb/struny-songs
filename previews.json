@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T16:15:04.513Z",
+  "updatedAt": "2026-12-21T23:19:43.913Z",
   "tracks": {
     "54": {
       "artist": "Алла Пугачёва",
@@ -56,6 +56,15 @@
       "recording": "https://musicbrainz.org/recording/8089c833-e0bd-49f8-8eca-477b6106b821",
       "verifiedAt": "2026-11-29T09:26:57.358Z"
     },
+    "234": {
+      "artist": "Егор Крид",
+      "title": "Надо ли",
+      "videoId": "qr_59cjYjzQ",
+      "start": 0,
+      "source": "musicbrainz-recording-free-stream",
+      "recording": "https://musicbrainz.org/recording/9d924a75-3363-400c-880a-7d85171a7df8",
+      "verifiedAt": "2026-12-21T23:15:39.406Z"
+    },
     "235": {
       "artist": "Егор Крид",
       "title": "Невеста",
@@ -64,6 +73,15 @@
       "source": "musicbrainz-recording-free-stream",
       "recording": "https://musicbrainz.org/recording/1ceec66e-163c-4425-af78-d5474f6ed428",
       "verifiedAt": "2026-11-29T09:26:05.102Z"
+    },
+    "236": {
+      "artist": "Егор Крид",
+      "title": "Папина дочка",
+      "videoId": "qzvoEDf1uMg",
+      "start": 0,
+      "source": "musicbrainz-recording-free-stream",
+      "recording": "https://musicbrainz.org/recording/23fd26b6-5065-4e67-aac5-95f7a603c223",
+      "verifiedAt": "2026-12-21T23:15:32.996Z"
     },
     "237": {
       "artist": "Егор Крид",
@@ -1483,97 +1501,97 @@
     },
     "210": {
       "signature": "джизус|открои глаза",
-      "checkedAt": "2026-11-29T18:18:08.163Z",
+      "checkedAt": "2026-12-21T23:19:43.566Z",
       "found": false
     },
     "211": {
       "signature": "джизус|ты ничего не поняла",
-      "checkedAt": "2026-11-29T18:18:04.850Z",
+      "checkedAt": "2026-12-21T23:19:23.674Z",
       "found": false
     },
     "212": {
       "signature": "джизус|человек которыи изменил все",
-      "checkedAt": "2026-11-29T18:17:45.217Z",
+      "checkedAt": "2026-12-21T23:19:20.672Z",
       "found": false
     },
     "213": {
       "signature": "джизус|что мы с тобои наделали",
-      "checkedAt": "2026-11-29T18:17:42.565Z",
+      "checkedAt": "2026-12-21T23:19:15.783Z",
       "found": false
     },
     "214": {
       "signature": "джизус|элисс",
-      "checkedAt": "2026-11-29T18:17:35.952Z",
+      "checkedAt": "2026-12-21T23:18:54.381Z",
       "found": false
     },
     "215": {
       "signature": "джизус|я познал себя",
-      "checkedAt": "2026-11-29T18:17:29.810Z",
+      "checkedAt": "2026-12-21T23:18:48.788Z",
       "found": false
     },
     "216": {
       "signature": "джизус|я умираю для тебя",
-      "checkedAt": "2026-11-29T18:17:23.682Z",
+      "checkedAt": "2026-12-21T23:18:33.837Z",
       "found": false
     },
     "217": {
       "signature": "диана гурцкая|ты здесь",
-      "checkedAt": "2026-11-29T18:17:18.859Z",
+      "checkedAt": "2026-12-21T23:18:14.437Z",
       "found": false
     },
     "218": {
       "signature": "диана гурцкая|ты знаешь мама",
-      "checkedAt": "2026-11-29T18:16:59.097Z",
+      "checkedAt": "2026-12-21T23:17:50.686Z",
       "found": false
     },
     "219": {
       "signature": "дискотека авария|малинки",
-      "checkedAt": "2026-11-29T18:16:52.789Z",
+      "checkedAt": "2026-12-21T23:17:42.720Z",
       "found": false
     },
     "220": {
       "signature": "дискотека авария|новогодняя",
-      "checkedAt": "2026-11-29T18:16:33.024Z",
+      "checkedAt": "2026-12-21T23:17:26.144Z",
       "found": false
     },
     "221": {
       "signature": "дора|вторилась",
-      "checkedAt": "2026-11-29T18:16:19.246Z",
+      "checkedAt": "2026-12-21T23:17:06.189Z",
       "found": false
     },
     "222": {
       "signature": "дора|дорадура",
-      "checkedAt": "2026-11-29T09:28:07.757Z",
+      "checkedAt": "2026-12-21T23:17:05.040Z",
       "found": false
     },
     "223": {
       "signature": "дора|ек",
-      "checkedAt": "2026-11-29T09:28:02.949Z",
+      "checkedAt": "2026-12-21T23:16:45.722Z",
       "found": false
     },
     "224": {
       "signature": "дора|лоллилав",
-      "checkedAt": "2026-11-29T09:27:43.204Z",
+      "checkedAt": "2026-12-21T23:16:38.891Z",
       "found": false
     },
     "225": {
       "signature": "дора|осень пьяная",
-      "checkedAt": "2026-11-29T09:27:43.025Z",
+      "checkedAt": "2026-12-21T23:16:37.962Z",
       "found": false
     },
     "226": {
       "signature": "дора|поздно feat feduk",
-      "checkedAt": "2026-11-29T09:27:23.301Z",
+      "checkedAt": "2026-12-21T23:16:24.662Z",
       "found": false
     },
     "227": {
       "signature": "дора|la boheme",
-      "checkedAt": "2026-11-29T09:27:22.053Z",
+      "checkedAt": "2026-12-21T23:16:23.008Z",
       "found": false
     },
     "228": {
       "signature": "евгении белоусов|девчонка девчонка",
-      "checkedAt": "2026-11-29T09:27:16.965Z",
+      "checkedAt": "2026-12-21T23:16:10.952Z",
       "found": false
     },
     "229": {
@@ -1588,7 +1606,7 @@
     },
     "231": {
       "signature": "егор крид|дым feat jony",
-      "checkedAt": "2026-11-29T09:26:44.936Z",
+      "checkedAt": "2026-12-21T23:15:59.787Z",
       "found": false
     },
     "232": {
@@ -1598,13 +1616,13 @@
     },
     "233": {
       "signature": "егор крид|завтра feat баста",
-      "checkedAt": "2026-11-29T09:26:25.016Z",
+      "checkedAt": "2026-12-21T23:15:58.991Z",
       "found": false
     },
     "234": {
       "signature": "егор крид|надо ли",
-      "checkedAt": "2026-11-29T09:26:24.842Z",
-      "found": false
+      "checkedAt": "2026-12-21T23:15:39.406Z",
+      "found": true
     },
     "235": {
       "signature": "егор крид|невеста",
@@ -1613,8 +1631,8 @@
     },
     "236": {
       "signature": "егор крид|папина дочка",
-      "checkedAt": "2026-11-29T09:25:58.781Z",
-      "found": false
+      "checkedAt": "2026-12-21T23:15:32.996Z",
+      "found": true
     },
     "237": {
       "signature": "егор крид|самая самая",
@@ -1623,12 +1641,12 @@
     },
     "238": {
       "signature": "елена ваенга|таига",
-      "checkedAt": "2026-11-29T09:25:31.370Z",
+      "checkedAt": "2026-12-21T23:15:31.042Z",
       "found": false
     },
     "239": {
       "signature": "жанна фриске|а на море белыи песок",
-      "checkedAt": "2026-11-29T09:25:26.564Z",
+      "checkedAt": "2026-12-21T23:15:11.251Z",
       "found": false
     },
     "240": {
@@ -6029,6 +6047,6 @@
   },
   "summary": {
     "catalogSize": 1127,
-    "verifiedVideos": 49
+    "verifiedVideos": 51
   }
 }
