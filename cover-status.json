@@ -5606,10 +5606,12 @@
       "found": true
     }
   },
-  "updatedAt": "2026-12-27T08:32:18.016Z",
+  "updatedAt": "2026-12-27T10:31:47.868Z",
   "summary": {
     "total": 1127,
     "covers": 881,
-    "withoutVerifiedCover": 246
+    "withoutVerifiedCover": 246,
+    "scannedThisRun": 0,
+    "foundThisRun": 0
   }
 }
