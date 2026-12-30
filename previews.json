@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T09:55:38.202Z",
+  "updatedAt": "2026-12-30T18:05:46.640Z",
   "tracks": {
     "54": {
       "artist": "Алла Пугачёва",
@@ -436,6 +436,15 @@
       "recording": "https://musicbrainz.org/recording/0387ab04-b1f3-4ce3-b7d2-ec2c25cdafd5",
       "verifiedAt": "2026-11-18T01:51:51.487Z"
     },
+    "1074": {
+      "artist": "Charlie Puth",
+      "title": "How Long",
+      "videoId": "CwfoyVa980U",
+      "start": 0,
+      "source": "musicbrainz-recording-free-stream",
+      "recording": "https://musicbrainz.org/recording/dab765a9-fa10-411d-a913-618e3364724e",
+      "verifiedAt": "2026-12-30T18:02:10.263Z"
+    },
     "1077": {
       "artist": "Ed Sheeran",
       "title": "Shivers",
@@ -451,6 +460,15 @@
       "start": 47,
       "source": "official-artist-youtube",
       "verifiedAt": "2026-11-17"
+    },
+    "1084": {
+      "artist": "Shawn Mendes",
+      "title": "There's Nothing Holdin' Me Back",
+      "videoId": "dT2owtxkU8k",
+      "start": 0,
+      "source": "musicbrainz-recording-free-stream",
+      "recording": "https://musicbrainz.org/recording/04409767-e55b-4551-bc4f-7d8c5ea6265e",
+      "verifiedAt": "2026-12-30T18:00:38.245Z"
     }
   },
   "attempts": {
@@ -5681,7 +5699,7 @@
     },
     "1052": {
       "signature": "kate bush|running up that hill",
-      "checkedAt": "2026-12-09T17:24:08.723Z",
+      "checkedAt": "2026-12-30T18:05:46.248Z",
       "found": false
     },
     "1053": {
@@ -5691,27 +5709,27 @@
     },
     "1054": {
       "signature": "toxi дора|знак",
-      "checkedAt": "2026-12-09T17:24:00.973Z",
+      "checkedAt": "2026-12-30T18:05:26.644Z",
       "found": false
     },
     "1055": {
       "signature": "би 2|без любви не греет солнце",
-      "checkedAt": "2026-12-09T17:23:53.531Z",
+      "checkedAt": "2026-12-30T18:05:20.209Z",
       "found": false
     },
     "1056": {
       "signature": "ваня дмитриенко мальбэк сюзанна|отражение",
-      "checkedAt": "2026-12-09T17:23:47.133Z",
+      "checkedAt": "2026-12-30T18:05:00.537Z",
       "found": false
     },
     "1057": {
       "signature": "потомучто|цветок",
-      "checkedAt": "2026-12-09T17:23:42.593Z",
+      "checkedAt": "2026-12-30T18:04:59.411Z",
       "found": false
     },
     "1058": {
       "signature": "егор крид|карма feat artik asti",
-      "checkedAt": "2026-12-09T17:23:36.353Z",
+      "checkedAt": "2026-12-30T18:04:54.171Z",
       "found": false
     },
     "1059": {
@@ -5721,17 +5739,17 @@
     },
     "1060": {
       "signature": "исполнитель не указан|на тихорецкую",
-      "checkedAt": "2026-12-09T17:23:34.835Z",
+      "checkedAt": "2026-12-30T18:04:34.438Z",
       "found": false
     },
     "1062": {
       "signature": "бонд с кнопкои|да 2 0",
-      "checkedAt": "2026-12-09T17:23:33.327Z",
+      "checkedAt": "2026-12-30T18:04:34.263Z",
       "found": false
     },
     "1063": {
       "signature": "джизус|последняя звезда",
-      "checkedAt": "2026-12-09T17:23:28.512Z",
+      "checkedAt": "2026-12-30T18:04:14.324Z",
       "found": false
     },
     "1064": {
@@ -5741,37 +5759,37 @@
     },
     "1065": {
       "signature": "каста|ды ды дым",
-      "checkedAt": "2026-12-09T17:23:08.748Z",
+      "checkedAt": "2026-12-30T18:03:54.579Z",
       "found": false
     },
     "1066": {
       "signature": "алена швец|плохая девочка",
-      "checkedAt": "2026-12-09T17:23:01.101Z",
+      "checkedAt": "2026-12-30T18:03:45.089Z",
       "found": false
     },
     "1067": {
       "signature": "даите танк|окна",
-      "checkedAt": "2026-12-09T17:22:56.284Z",
+      "checkedAt": "2026-12-30T18:03:26.682Z",
       "found": false
     },
     "1068": {
       "signature": "женя трофимов|нравится",
-      "checkedAt": "2026-12-09T17:22:36.497Z",
+      "checkedAt": "2026-12-30T18:03:08.278Z",
       "found": false
     },
     "1069": {
       "signature": "9mice егор крид темныи принц madk1d|jealous",
-      "checkedAt": "2026-12-09T17:22:35.102Z",
+      "checkedAt": "2026-12-30T18:02:49.872Z",
       "found": false
     },
     "1070": {
       "signature": "akmal|ты больше чем любовь",
-      "checkedAt": "2026-12-09T17:22:30.353Z",
+      "checkedAt": "2026-12-30T18:02:30.154Z",
       "found": false
     },
     "1071": {
       "signature": "anna asti дима билан|эпилог",
-      "checkedAt": "2026-12-09T17:22:30.176Z",
+      "checkedAt": "2026-12-30T18:02:29.964Z",
       "found": false
     },
     "1072": {
@@ -5786,12 +5804,12 @@
     },
     "1074": {
       "signature": "charlie puth|how long",
-      "checkedAt": "2026-12-09T17:22:10.402Z",
-      "found": false
+      "checkedAt": "2026-12-30T18:02:10.263Z",
+      "found": true
     },
     "1075": {
       "signature": "dose|не спросят",
-      "checkedAt": "2026-12-09T17:22:04.097Z",
+      "checkedAt": "2026-12-30T18:01:54.650Z",
       "found": false
     },
     "1076": {
@@ -5801,22 +5819,22 @@
     },
     "1079": {
       "signature": "елка|не брошу на полпути",
-      "checkedAt": "2026-12-09T17:21:44.331Z",
+      "checkedAt": "2026-12-30T18:01:36.237Z",
       "found": false
     },
     "1080": {
       "signature": "hensy|забрал",
-      "checkedAt": "2026-12-09T17:21:44.156Z",
+      "checkedAt": "2026-12-30T18:01:17.829Z",
       "found": false
     },
     "1081": {
       "signature": "hollyflame|ловлю",
-      "checkedAt": "2026-12-09T17:21:24.391Z",
+      "checkedAt": "2026-12-30T18:00:58.081Z",
       "found": false
     },
     "1082": {
       "signature": "navai|компромисс",
-      "checkedAt": "2026-12-09T17:21:24.215Z",
+      "checkedAt": "2026-12-30T18:00:57.922Z",
       "found": false
     },
     "1083": {
@@ -5826,8 +5844,8 @@
     },
     "1084": {
       "signature": "shawn mendes|there s nothing holdin me back",
-      "checkedAt": "2026-12-09T17:21:04.462Z",
-      "found": false
+      "checkedAt": "2026-12-30T18:00:38.246Z",
+      "found": true
     },
     "1085": {
       "signature": "ssshhhiiittt|чик чирик",
@@ -6036,17 +6054,17 @@
     },
     "1126": {
       "signature": "машина времени|разговор в поезде",
-      "checkedAt": "2026-12-09T17:20:38.359Z",
+      "checkedAt": "2026-12-30T17:59:58.428Z",
       "found": false
     },
     "1127": {
       "signature": "чиж co|о любви",
-      "checkedAt": "2026-12-09T17:20:58.131Z",
+      "checkedAt": "2026-12-30T18:00:18.070Z",
       "found": false
     }
   },
   "summary": {
     "catalogSize": 1127,
-    "verifiedVideos": 51
+    "verifiedVideos": 53
   }
 }
